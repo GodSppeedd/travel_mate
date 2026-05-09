@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634310238273",
+    "project_id": "travel-mate-ba843",
+    "storage_bucket": "travel-mate-ba843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634310238273:android:2d8fd292c9712bbe1f26c0",
+        "android_client_info": {
+          "package_name": "com.example.travel_mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuKKKV1dwiYKVVMKvfP0ldgAY6nFEOHlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
